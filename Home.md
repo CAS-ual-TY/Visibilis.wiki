@@ -17,10 +17,10 @@ The GUI usually (depending on the mod) consists of three different parts:
 ### Header
 The header is the bar at the top. It contains the **undo** and **redo** buttons and may contain more things (depending on mod).
 
-### Node List
+### Node list
 This is the list of nodes on the right that are stacked on top of each other. You click on one of these and they will appear in the actual code print. At the top you have a search bar; all nodes have different search tags which usually contain their name and the name of the mod that added them.
 
-### Code Print
+### Code print
 The big window with the grey background is the actual coding part. It contains all your nodes and displays all your connections. You can modify everything in here.
 
 ## Controls
@@ -34,3 +34,18 @@ If you hover over the node list, you **scroll** **up** and **down** by clicking 
 * To **connect** two node fields, click on the output first, then on the input you want to connect to. If it does not work then most likely the two data are not compatible (eg. player -> position is not compatible; you would have to extract the position of the player first, then connect the result to the position input you want to connect to).
 * To **disconnect** two node fields or set an **immediate value** into an input, simply click on the input. Not all data types allow you to write an immediate value into an input (eg. numbers and text allow it, positions and players do not).
 * To **delete** a node or see **more options**, right click on the header.
+
+# How it works
+
+## Introduction
+Here I will explain everything about how this language works so you understand the language and can predict what code prints are going to do. Just like with a more typical coding language (like Java) you can make mistakes easily here, as well.
+
+## Data types
+I have aready briefly mentioned data types. These are the equivalent of types in Java. They describe what an object of data is. It could be a number, it could be a player. It could be a vector which you can split into three numbers. Said vector could be the position of said player. And so on. Data types are marked by color. Similar colors usually mean similar types. Eg. different number types (integers: whole numbers; floats: decimal numbers) are all yellow-ish.
+
+### Exec data type
+There is one exception however and that is the exec (aka. execution) data type. This data type actually does not pass any data around. Instead is just decides the order of execution.
+
+## Order of execution
+WIP
+TODO
